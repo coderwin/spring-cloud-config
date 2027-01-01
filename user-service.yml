@@ -9,4 +9,4 @@ token:
   secret: '{cipher}AYDYTTADFIPh2QFslO9DA9YPDgMaKvkSexP0GMJFo6PZlptwXu5wTbEN29Qbb16VjscAHfpC0jz2rd0gzI/nom0GzPvAyZo/1sqqClGyD2kXKGHg3f1YX02d57RDARj5Ql8wsoJC3FiTZQiqiAGY0GEUpSgHC+EUA4aAbfFDM3m/Kwc7GifBkMVT4iRI7/xLtu8WVEGCDV48ghR2B5k2Qd8WBynyuygwwO0Z5Zed6UgJt2hlWfVWY8ty5HtpwsD6wnWzQP09XP1gu5+I+fJgENqDVdzaDV6dti1mPU04sX6Se0bvqyD2vwWwDsLowTFk4dbQLH5njdkC5OeBzTO/3ZM4Gd08TG0WyhLNbbCd55G9P2SNUM3DOD/o4gvxpPOPzz/8oPaj3HjCtXLVCjmTmpx/EpcTSXmeTQGLAr8GtKztVdToKL++8/SLOY45+OPM5gnZT1S5OwdFzr1Y0eZX8wyizpTYoAD0JamXQvIlOMpywaN1xzuydPytspAwN/NnRm7wZd529OBe2ZQ38SpmhxHnoIxXOjCRDF0MRNeZbfC6uOsHagvoOanawgftWecMoKjtIKR1UcS+9ThDbsfYnluw'
 
 order-service:
-  url: http://order-service:8000/order-service/%s/orders
+  url: http://order-service/order-service/%s/orders

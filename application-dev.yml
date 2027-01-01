@@ -1,6 +1,6 @@
 token:
   expiration_time: 864000000
-  secret: remote-dev-application-v2-default-my-very-long-secret-12345893123-from-git
+  # secret: remote-dev-a  pplication-v2-default-my-very-long-secret-12345893123-from-git
 
 gateway:
   ip: 192.168.0.8

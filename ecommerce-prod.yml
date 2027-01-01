@@ -1,6 +1,6 @@
 token:
   expiration_time: 123000000
-  secret: default-my-very-long-secret-12345893123-from-git
+  # secret: default-my-very-long-secret-12345893123-from-git
 
 gateway:
   ip: 192.168.0.8.1233

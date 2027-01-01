@@ -3,7 +3,7 @@ spring:
     driver-class-name: org.h2.Driver
     url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;
     username: sa
-    password: '{cipher}05947724650a6dd4beaeb4b1512cd32b5b6ee6b85fc0636d1888f42e09d696eb'
+    password: '{cipher}AYAKBC2owVJfPrLVRrXNqmz2lAsl0GiN1CkRLsRutsPHHBn936q87XoN1L+g2tO+3QqlWpMevz/QcSy21cP2DLRFymOmsLj4EJ7uCzjg/k8nb5NzrAT7/ZeFemC/nV5P1zeKveY+my25XG14GPW2NBkBpWt9Hve8fOnlZrXRwYBtUvPY7+oTSTW82DRrWWYXiPRHUrI328UT0sGOP20/cktscbCvlhvVRlY+yN+PKyFWJesMFudGJOMU+/ZMd7CjWPy14YA17QCMRx0+Rzy2B9EN7K5gCYrNufkQMCEzE4P0o1UchNb1mfdtnc/9IM6NzDL7dDXGdnmuqiATnaMv/qK01G+hICIXRpcGXmxyc7qKasyiYpYCX2/Qlao5UtNvGC+mN3OelStITipUDeNvskLE3dwj3exy30Udw1k+xk3jdSt0dtaWE5Bb1Zg0xz38FkbsRCt3/Ebi+W3PCwXUBA6l3BDe1ulpuKbUKPCGws5Qye6YMzf4sft507sEQOMtoQm84ncQKblMV44ma5Icfhxch48iBoU1Vmwnh68V/tKTHQ=='
 
 token:
   secret: my-very-long-secret-key-1234556123123

@@ -1,3 +1,10 @@
 keytool -genkeypair -alias apiEncryptionKey -keyalg RSA \
 -dname "CN=Kenneth lee, OU=API Development, O=test.co.kr, L=Seoul, C=KR" \
 -keypass "1q2w3e4" -keystore apiEncryptionKey.jks -storepass "1q2w3e"
+
+
+
+keytool -list -keystore apiEncryptionKey.jks  -v
+
+# public-key.pem
+keytool -exportcert -alias apiEncryptionKey -keystore apiEncryptionKey.jks -rfc -file apiEncryptionKey.pem

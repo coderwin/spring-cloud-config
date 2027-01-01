@@ -3,4 +3,4 @@ spring:
     driver-class-name: org.h2.Driver
     url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;
     username: sa
-    password: '{cipher}c45b220a09c0aa87aabb5fe03d738889d0a9a0bc1ca75d64c5e9322f0aa3ca60'
+    password: '{cipher}5b5fce0cadf757bf871a49b3bdb98405dcb8d9431aed3b07b1fb4bebc6dd0472'
